@@ -19,23 +19,31 @@ Example of usage.
 `// Or convert a document created from a class that doesn't inherit from the IDocument interface by specifying an id parameter`
 
 `int id = "S0ME1D";`
+
 `var document2 = new SomeOtherClass();`
+
 `dynamic reactiveDocument2 = document.ToReactiveDocument(id);`
 
 `// Add reactive document to publication`
+
 `somePublication.Add(document1);`
 
 `// Swap a document in a publication`
+
 `somePublication.Change(document2); // assumes document2 has the same id`
 
 `// As the document is reactive subscribers are notified on any changes to a document or the document collection`
+
 `document2.name = "some new name";`
+
 `document2.age = 33;`
 
 `// Enumerate through all subscriptions to a publication`
+
 `foreach(var subscription in server.Subscriptions.GetSubscriptions("somePublication"))`
 
 `// Or enumerate through all subscriptions`
+
 `foreach(var subscription in server.Subscriptions)`
 
 `// Add methods to be called from DDP method message requests`
@@ -50,4 +58,5 @@ Example of usage.
 `server.Methods.Add("AddProduct", AddProduct);`
 
 `// Should you choose to invoke a method on the server`
+
 `server.Methods.Call("AddProduct", param1, param2) // ...`
