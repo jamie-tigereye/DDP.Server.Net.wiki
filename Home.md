@@ -5,9 +5,11 @@ Still in need of thorough testing and refactoring!!!
 Example of usage.
 
 `// Create a new instance of the ddp server`
+
 `var server = new DDPServer(3000);`
 
 `// Create a reactive collection`
+
 `var somePublication = server.Publications.Publish("somePublication");`
 
 `// Convert a document created from a class that inherits from the IDocument interface to a reactive document`
